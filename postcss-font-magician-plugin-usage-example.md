@@ -29,7 +29,8 @@ var fontmagic = require('postcss-font-magician');
 
 var processors = [
 	fontmagic({
-		hosted: '../fonts'
+		// hosted: '../fonts' // work incorrect
+		custom: require('directory-fonts-complete')('../fonts')
 	})
 ];
 
